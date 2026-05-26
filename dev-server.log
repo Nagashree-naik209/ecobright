@@ -1,0 +1,33 @@
+
+> ecobright@0.1.0 dev
+> concurrently "cd backend && npm start" "cd frontend && npm start"
+
+(node:5876) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[0] 
+[0] > ecobright-backend@0.1.0 start
+[0] > node index.js
+[0] 
+[1] 
+[1] > frontend@0.1.0 start
+[1] > react-scripts start
+[1] 
+[0] EcoBright backend listening on http://localhost:5000
+[1] (node:6680) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+[1] (Use `node --trace-deprecation ...` to show where the warning was created)
+[1] (node:6680) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[1] (node:6680) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[1] Starting the development server...
+[1] 
+[1] Compiled successfully!
+[1] 
+[1] You can now view frontend in the browser.
+[1] 
+[1]   Local:            http://localhost:3000
+[1]   On Your Network:  http://10.15.252.127:3000
+[1] 
+[1] Note that the development build is not optimized.
+[1] To create a production build, use npm run build.
+[1] 
+[1] webpack compiled [1m[32msuccessfully[39m[22m
+[1] (node:6680) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
